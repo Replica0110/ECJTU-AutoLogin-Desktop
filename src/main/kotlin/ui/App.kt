@@ -63,6 +63,7 @@ fun app(
                         }
                         showInfoDialog = false },
                     popupMenuText = "选择运营商",
+                    // 顺序对应 isp：1=中国移动(cmcc)、2=中国联通(unicom)、3=中国电信(telecom)
                     popupMenuItems = listOf("中国移动", "中国联通", "中国电信"),
                     popupMenuItemIndex = isp.value-1,
                     onDismissRequest = {showInfoDialog=false},

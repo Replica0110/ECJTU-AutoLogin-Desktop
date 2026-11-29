@@ -48,8 +48,8 @@ class LoginService {
         }
         val strTheISP = when (theISP) {
             1 -> "cmcc"
-            2 -> "telecom"
-            else -> "unicom"
+            2 -> "unicom"
+            else -> "telecom"
         }
 
         val client = OkHttpClient.Builder()

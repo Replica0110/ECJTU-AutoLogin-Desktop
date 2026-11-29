@@ -53,7 +53,7 @@ def main(student_id, password, isp):
 
 
 if __name__ == "__main__":
-    student_id = "12346789" // 学号
-    password = "123456789" // 密码
-    isp = "cmcc" // 中国移动："cmcc"  联通："telecom"  电信："unicom"
+    student_id = "12346789"  # 学号
+    password = "123456789"  # 密码
+    isp = "cmcc"  # 中国移动："cmcc"  联通："unicom"  电信："telecom"
     main(student_id, password, isp)
